@@ -11,14 +11,22 @@ config_version=5
 [application]
 
 config/name="Plant Versus Zombies 2: Hybrid Fusions"
-config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
 config/tags=PackedStringArray("2d", "game")
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+config/icon="res://icon.svg"
+boot_splash/show_image=false
+boot_splash/stretch_mode=0
+boot_splash/use_filter=false
 
 [display]
 
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/stretch/mode="viewport"
+
+[gui]
+
+theme/custom="uid://c08bkofejw2tb"
+theme/custom_font="uid://dyadldxtodovf"
 
 [physics]
 
@@ -27,5 +35,4 @@ window/stretch/aspect="expand"
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method="mobile"

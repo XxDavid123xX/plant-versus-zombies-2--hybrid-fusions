@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bh574js04axhp"
-path="res://.godot/imported/ATLASES_WORLDMAPSPINE_1536_00_PTX.png-b4ae78b0c9d93df95893786be24fe017.ctex"
+path="res://.godot/imported/ATLASES_WORLDMAPSPINE_1536_00_PTX.png-67944a9ce6b5fe335d399d8e7f931a2d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Global/ATLASES_WORLDMAPSPINE_1536_00_PTX.png"
-dest_files=["res://.godot/imported/ATLASES_WORLDMAPSPINE_1536_00_PTX.png-b4ae78b0c9d93df95893786be24fe017.ctex"]
+source_file="res://sprites/global/ATLASES_WORLDMAPSPINE_1536_00_PTX.png"
+dest_files=["res://.godot/imported/ATLASES_WORLDMAPSPINE_1536_00_PTX.png-67944a9ce6b5fe335d399d8e7f931a2d.ctex"]
 
 [params]
 

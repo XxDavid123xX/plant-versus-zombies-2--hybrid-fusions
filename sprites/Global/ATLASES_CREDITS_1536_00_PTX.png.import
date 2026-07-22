@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3lhr08smwap4"
-path="res://.godot/imported/ATLASES_CREDITS_1536_00_PTX.png-8888ec7d13e53d584b18d4d6144d0234.ctex"
+path="res://.godot/imported/ATLASES_CREDITS_1536_00_PTX.png-c72f887401bb48752634287f2209f6c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Global/ATLASES_CREDITS_1536_00_PTX.png"
-dest_files=["res://.godot/imported/ATLASES_CREDITS_1536_00_PTX.png-8888ec7d13e53d584b18d4d6144d0234.ctex"]
+source_file="res://sprites/global/ATLASES_CREDITS_1536_00_PTX.png"
+dest_files=["res://.godot/imported/ATLASES_CREDITS_1536_00_PTX.png-c72f887401bb48752634287f2209f6c7.ctex"]
 
 [params]
 

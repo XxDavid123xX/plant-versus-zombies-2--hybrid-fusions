@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ckbmbxwm4n4ek"]
+
+[node name="TestLevel" type="Node2D" unique_id=1244372750]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1713059512]
